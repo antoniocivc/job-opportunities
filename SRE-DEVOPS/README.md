@@ -1,6 +1,6 @@
 # SRE / DevOps
 
-**Vagas com candidatura aberta verificadas em 14/12/2026.** Localidade, modalidade e remuneração refletem o anúncio consultado; confirme esses dados no link antes de se candidatar.
+**Revisadas em 14/12/2026.** Anúncios confirmados como encerrados foram removidos. Páginas inacessíveis ou sem status conclusivo de candidatura permanecem no catálogo para revalidação; confirme a disponibilidade no anúncio antes de se candidatar.
 
 | Empresa — vaga | País / localidade | Modelo | Salário divulgado | Tecnologias e práticas citadas | Resumo | Anúncio |
 |---|---|---|---|---|---|---|
@@ -36,7 +36,6 @@
 | Hays — Site Reliability Engineer | Portugal · Porto · híbrido, 1 dia por semana no escritório | Híbrido | Não divulgada | AWS, Kubernetes, Datadog | Pleno/sênior, AWS, Datadog, Kubernetes e incidentes | [Abrir vaga](https://pt.linkedin.com/jobs/view/site-reliability-engineer-at-hays-4491515216) |
 | Smart Consulting — DevOps Engineer | Portugal · Porto híbrido | Híbrido | Pleno €14–28 mil/ano; sênior €20–49 mil/ano | AWS, Terraform, GitLab CI/CD, CI/CD | Início imediato valorizado | [Abrir vaga](https://pt.linkedin.com/jobs/view/devops-engineer-at-smart-consulting-4488587140) |
 | Hays — SRE / Platform Engineer | Portugal · Portugal · remoto para residentes no país | Remoto | Não divulgada | AKS, Terraform, Argo CD, Grafana, OpenTelemetry, SLO/SLI | AKS, Terraform, Argo CD/Flux, OpenTelemetry, Grafana e SLOs | [Abrir vaga](https://pt.linkedin.com/jobs/view/sre-platform-engineer-at-hays-4488123647) |
-| Integer Consulting — AWS Cloud Engineer (DevOps) | Portugal · remoto em Portugal | Remoto | Não divulgada | AWS, Docker, GitLab CI/CD, CI/CD, Python, Bash | Infraestrutura cloud, automação e operação de plataformas. | [Abrir vaga](https://integer.pt/en/opportunity/aws-cloud-engineer-devops) |
 | Intermedia — Sr. DevOps Engineer – AWS | Portugal · remoto em Portugal | Remoto | Não divulgada | AWS | Infraestrutura cloud, automação e operação de plataformas. | [Abrir vaga](https://pt.linkedin.com/jobs/view/sr-devops-engineer-aws-at-intermedia-intelligent-communications-4494841017) |
 | Intermedia — Senior DevOps Engineer – Voice | Portugal · remoto local | Remoto | Não divulgada | Não detalhadas no anúncio consultado | Infraestrutura de comunicações | [Abrir vaga](https://intermedia.pinpointhq.com/en/postings/ca48eaa8-119f-4bec-beb8-0599b3ee45f7) |
 | EPAM — Senior SRE / AI Ops Engineer | Remoto do Brasil · múltiplos países | Remoto | Não divulgado | Terraform | Terraform, operação cloud e automação | [Abrir vaga](https://careers.epam.com/en/vacancy/senior-sre-ai-ops-engineer-blt01n0gaenralvmffs_en) |
