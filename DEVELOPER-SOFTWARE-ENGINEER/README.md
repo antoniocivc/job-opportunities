@@ -1,6 +1,6 @@
 # Developer / Software Engineer
 
-**Vagas com candidatura aberta verificadas em 11/12/2026.** Localidade, modalidade e remuneração refletem o anúncio consultado; confirme esses dados no link antes de se candidatar.
+**Revisadas em 14/12/2026.** Anúncios confirmados como encerrados foram removidos. Páginas inacessíveis ou sem status conclusivo de candidatura permanecem no catálogo para revalidação; confirme a disponibilidade no anúncio antes de se candidatar.
 
 | Empresa — vaga | País / localidade | Modelo | Salário divulgado | Tecnologias e práticas citadas | Resumo | Anúncio |
 |---|---|---|---|---|---|---|
