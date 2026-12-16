@@ -1,4 +1,4 @@
-# ATUALIZADO EM: 14/12/2026
+# ATUALIZADO EM: 16/12/2026
 
 > Atualize esta data sempre que o repositório receber uma nova alteração; ela deve mostrar a data da atualização mais recente.
 
@@ -6,7 +6,7 @@
 
 Diretório comunitário de oportunidades para profissionais de tecnologia, com foco em SRE, DevOps, bancos de dados e desenvolvimento de software. O objetivo é ajudar pessoas da área a encontrar vagas em diferentes países e modalidades de trabalho.
 
-As listagens são revisadas e atualizadas com frequência. Cada entrada aponta para o anúncio original e registra a data da última verificação. Nesta revisão, realizada em **14 de dezembro de 2026**, anúncios confirmados como encerrados foram removidos; links sem status conclusivo permanecem sinalizados para revalidação antes da candidatura.
+As listagens são revisadas e atualizadas com frequência. Cada entrada aponta para o anúncio original e registra a data da última verificação. Nesta revisão, realizada em **16 de dezembro de 2026**, anúncios confirmados como encerrados foram removidos; links sem status conclusivo permanecem sinalizados para revalidação antes da candidatura.
 
 ## Categorias
 
