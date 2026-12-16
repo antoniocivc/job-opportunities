@@ -1,6 +1,6 @@
 # Database
 
-**Revisadas em 14/12/2026.** Anúncios confirmados como encerrados foram removidos. Páginas inacessíveis ou sem status conclusivo de candidatura permanecem no catálogo para revalidação; confirme a disponibilidade no anúncio antes de se candidatar.
+**Revisadas em 16/12/2026.** Anúncios confirmados como encerrados foram removidos. Páginas inacessíveis ou sem status conclusivo de candidatura permanecem no catálogo para revalidação; confirme a disponibilidade no anúncio antes de se candidatar.
 
 | Empresa — vaga | País / localidade | Modelo | Salário divulgado | Tecnologias e práticas citadas | Resumo | Anúncio |
 |---|---|---|---|---|---|---|
