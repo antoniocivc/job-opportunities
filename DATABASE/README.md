@@ -1,6 +1,6 @@
 # Database
 
-**Revisadas em 19/12/2026.** Confira os requisitos e os prazos na página da vaga antes de se candidatar.
+**Revisadas em 22/12/2026.** Confira os requisitos e os prazos na página da vaga antes de se candidatar.
 
 | Empresa — vaga | País / localidade | Modelo | Salário divulgado | Tecnologias e práticas citadas | Resumo | Anúncio |
 |---|---|---|---|---|---|---|
