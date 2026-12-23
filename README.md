@@ -1,4 +1,4 @@
-# ATUALIZADO EM: 22/12/2026
+# ATUALIZADO EM: 23/12/2026
 
 > Atualize esta data sempre que o repositório receber uma nova alteração.
 
@@ -6,7 +6,7 @@
 
 Diretório comunitário de oportunidades para profissionais de tecnologia, com foco em SRE, DevOps, bancos de dados e desenvolvimento de software. O objetivo é ajudar pessoas da área a encontrar vagas em diferentes países e modalidades de trabalho.
 
-As listagens são revisadas e atualizadas com frequência. Cada categoria informa a data da revisão e traz links para os anúncios ou formulários. Na revisão de **22 de dezembro de 2026**, removemos 12 anúncios encerrados ou indisponíveis e incluímos 30 oportunidades remotas de SRE e DevOps. O catálogo reúne 94 vagas nas três categorias.
+As listagens são revisadas e atualizadas com frequência. Cada categoria informa a data da revisão e traz links para os anúncios ou formulários. Na revisão de **23 de dezembro de 2026**, conferimos os 94 anúncios existentes e incluímos 10 vagas remotas de SRE e DevOps. O catálogo reúne 104 vagas nas três categorias.
 
 ## Categorias
 

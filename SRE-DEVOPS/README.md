@@ -1,6 +1,21 @@
 # SRE / DevOps
 
-**Revisadas em 22/12/2026.** Confira os requisitos e os prazos na página da vaga antes de se candidatar.
+**Revisadas em 23/12/2026.** Confira os requisitos e os prazos na página da vaga antes de se candidatar.
+
+## 10 novas vagas • 23 de dezembro de 2026
+
+| Empresa — vaga | País / localidade | Modelo | Salário divulgado | Tecnologias e práticas citadas | Resumo | Anúncio |
+|---|---|---|---|---|---|---|
+| AgilityFeat — Senior DevOps Engineer | América Latina | Remoto • Contractor | Pagamento mensal em USD, faixa não divulgada | AWS, GCP, Terraform, Ansible, Kubernetes, Datadog | Automatizar infraestrutura e entregas de aplicações em tempo real. Horário do leste ou centro dos EUA. | [Abrir vaga](https://agilityfeat.bamboohr.com/careers/72) |
+| SPUN — Analista DevOps/SRE Pleno | Brasil | Remoto • PJ | R$ 12.000–14.000/mês | GCP, Kubernetes, Terraform, GitHub Actions, Argo CD, Helm, New Relic | Automatizar entregas com GitOps e monitorar serviços em produção. Anúncio VIP no Melhores Empregos. Verifique as condições de acesso. | [Abrir vaga](https://www.melhoresempregos.com/vaga/analista-devops-sre-pleno/remoto/276685/) |
+| Luby — SRE/DevOps AWS Sênior | Brasil | Remoto • PJ | Não divulgado | AWS, EKS, Terraform, Linux, IAM, PostgreSQL | Provisionar ambientes AWS e administrar clusters EKS. Inclui configuração e manutenção de PostgreSQL. | [Abrir vaga](https://luby.inhire.app/vagas/b9bbb725-d000-47e3-993a-9c5bc537753b/profissional-sredevops-aws-senior-remoto) |
+| Grupo Adriano Cobuccio — DevOps Engineer Sênior | Brasil | Remoto • PJ | Não divulgado | GCP, Kubernetes, Terraform, Argo CD, Helm, Azure DevOps, Grafana | Automatizar entregas de aplicações financeiras e monitorar clusters em produção. | [Abrir vaga](https://grupoadrianocobuccio.vagas.solides.com.br/vaga/897539?applicationSource=solides-mcp) |
+| PremierSoft — DevOps Sênior | Brasil | Remoto • PJ | Não divulgado | AWS, ECS, ECR, Kubernetes, GitLab CI/CD, Argo CD | Gerenciar clusters e automatizar a entrega de aplicações na AWS. Anúncio VIP no Melhores Empregos. Verifique as condições de acesso. | [Abrir vaga](https://www.melhoresempregos.com/vaga/devops-senior/remoto/162378/) |
+| Lighthouse IT — DevOps Engineer Sênior • Segurança | Brasil | Remoto • PJ | Não divulgado | AWS, Azure, Terraform, Bicep, CloudFormation | Projetar infraestrutura resiliente e atuar na resposta a incidentes de segurança. Anúncio VIP no Melhores Empregos. Verifique as condições de acesso. | [Abrir vaga](https://www.melhoresempregos.com/vaga/devops-engineer-senior-aws-amp-azure-seguranca/remoto/239545/) |
+| ICON IT — Engenheiro DevOps Pleno/Sênior • 135724-1 | Brasil | Remoto • PJ | Não divulgado | Docker, Kubernetes, CI/CD, Terraform, CloudFormation | Desenhar pipelines, automatizar infraestrutura e melhorar a observabilidade dos ambientes. Anúncio VIP no Melhores Empregos. Verifique as condições de acesso. | [Abrir vaga](https://www.melhoresempregos.com/vaga/engenheiro-a-devops-pleno-senior-remoto-135724-1/remoto/251505/) |
+| Empresa confidencial — DevOps / Platform Engineer Sênior | Brasil | Remoto • PJ | Não divulgado | Azure, AKS, Kubernetes, Helm, Terraform, Key Vault | Operar clusters em produção e padronizar a infraestrutura Azure. | [Abrir vaga](https://vaga-ja.com/vagas/c/QSEBRAYBFK?jobBoardSource=gupy_portal) |
+| Framework Digital — Analista DevOps GCP Sênior | Brasil | Remoto • PJ | Não divulgado | GCP, GKE, Cloud Run, Terraform, VPC, IAM | Automatizar ambientes no Google Cloud e administrar serviços de rede e computação. Anúncio VIP no Melhores Empregos. Verifique as condições de acesso. | [Abrir vaga](https://www.melhoresempregos.com/vaga/analista-devops-gcp-senior/remoto/255397/) |
+| Lyncas — DevOps Sênior | Brasil | Remoto • PJ | Não divulgado | Docker, Kubernetes, Terraform, .NET, CI/CD, APM | Construir pipelines para aplicações .NET e configurar métricas, logs e monitoramento de desempenho. Anúncio VIP no Melhores Empregos. Verifique as condições de acesso. | [Abrir vaga](https://www.melhoresempregos.com/vaga/devops-senior/remoto-br/621089/) |
 
 ## 30 novas vagas • revisão de 22 de dezembro de 2026
 
