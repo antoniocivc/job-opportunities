@@ -1,4 +1,4 @@
-# ATUALIZADO EM: 23/12/2026
+# ATUALIZADO EM: 24/12/2026
 
 > Atualize esta data sempre que o repositório receber uma nova alteração.
 
@@ -6,7 +6,7 @@
 
 Diretório comunitário de oportunidades para profissionais de tecnologia, com foco em SRE, DevOps, bancos de dados e desenvolvimento de software. O objetivo é ajudar pessoas da área a encontrar vagas em diferentes países e modalidades de trabalho.
 
-As listagens são revisadas e atualizadas com frequência. Cada categoria informa a data da revisão e traz links para os anúncios ou formulários. Na revisão de **23 de dezembro de 2026**, conferimos os 94 anúncios existentes e incluímos 10 vagas remotas de SRE e DevOps. O catálogo reúne 104 vagas nas três categorias.
+As listagens são revisadas e atualizadas com frequência. Cada categoria informa a data da revisão e traz links para os anúncios ou formulários. Em **24/12/2026**, revisamos os três anúncios de Developer / Software Engineer, adicionamos uma vaga de Elixir e removemos zero vagas. O catálogo reúne **105 vagas**, das quais 4 são de desenvolvimento. SRE / DevOps e Database não foram revalidadas nesta rodada.
 
 ## Categorias
 
