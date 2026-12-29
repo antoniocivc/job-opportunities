@@ -1,6 +1,21 @@
 # SRE / DevOps
 
-**Revisadas em 23/12/2026.** Confira os requisitos e os prazos na página da vaga antes de se candidatar.
+**Revisadas em 29/12/2026.** Confira os requisitos e os prazos na página da vaga antes de se candidatar.
+
+## 10 novas vagas • 29 de dezembro de 2026
+
+| Empresa — vaga | País / localidade | Modelo | Salário divulgado | Tecnologias e práticas citadas | Resumo | Anúncio |
+|---|---|---|---|---|---|---|
+| CodeRoad — Senior DevOps Engineer | América Latina | Remoto • Contractor | Não divulgado | Terraform, Pulumi, Docker, Kubernetes, AWS | Automatizar infraestrutura, entregas e observabilidade para clientes dos EUA. Inglês avançado obrigatório. | [Abrir vaga](https://job-boards.greenhouse.io/coderoad/jobs/4164237009) |
+| We Are Tims — DevOps Engineer Pleno ou Sênior | América Latina | Remoto • Contrato a confirmar | USD mensais via Ontop, faixa não divulgada | AWS, Azure ou GCP, Kubernetes, Docker, Terraform | Administrar ambientes cloud e orquestrar contêineres. Jornada das 12h às 20h no horário da Espanha. | [Abrir vaga](https://www.careers-page.com/we-are-tims/job/3WR9W64V) |
+| Gorillas Group — SRE Sênior | Brasil | Remoto • PJ | Não divulgado | Kubernetes, CI/CD, CDN, WAF, observabilidade | Investigar incidentes em produção e melhorar a confiabilidade de plataformas transacionais. | [Abrir vaga](https://vagas.solides.com.br/vaga/868665) |
+| 4Smart Cloud — Analista DevOps Pleno | Brasil | Remoto • PJ | Não divulgado | AWS, Azure DevOps, Kubernetes | Automatizar a integração entre desenvolvimento e operações. A vaga pede domínio avançado das três tecnologias. | [Abrir vaga](https://vagas.solides.com.br/vaga/816039) |
+| Qi Network — Platform / DevOps Engineer Sênior | Brasil | Remoto • PJ | Não divulgado | GCP, Azure DevOps, CI/CD | Otimizar recursos do Google Cloud e automatizar entregas. Exige conversação em inglês avançado. | [Abrir vaga](https://qinetwork.vagas.solides.com.br/vaga/954910) |
+| Skopia Digital — DevOps/SRE Sênior (AWS) | Brasil | Remoto • PJ | Não divulgado | AWS, Datadog, Terraform, Docker, Kubernetes | Evoluir ambientes AWS, automatizar o provisionamento e melhorar a observabilidade com Datadog. Anúncio VIP no Melhores Empregos. Confira as condições de acesso. | [Abrir vaga](https://www.melhoresempregos.com/vaga/devops-sre-senior-aws/remoto/1208602/) |
+| MadeinWeb — SRE Sênior | Brasil | Remoto • PJ | Não divulgado | Azure, AWS, OCI ou GCP, Grafana, Prometheus, Terraform | Sustentar ambientes críticos em múltiplas nuvens e criar procedimentos de resposta a incidentes. Anúncio VIP no Melhores Empregos. Confira as condições de acesso. | [Abrir vaga](https://www.melhoresempregos.com/vaga/sre-senior-site-reliability-engineer/remoto/1497059/) |
+| Zallpy Digital — DevOps Sênior • SRE e Automação | Brasil | Remoto • PJ | Não divulgado | Linux, AWS, Docker, Kubernetes, Terraform, OpenTelemetry | Diagnosticar falhas em aplicações e contêineres. Experiência com EKS e RKE2 é diferencial. Anúncio VIP no Melhores Empregos. Confira as condições de acesso. | [Abrir vaga](https://www.melhoresempregos.com/vaga/devops-senior-sre-e-automacao/remoto/1427938/) |
+| Makasí — DevOps Engineer Pleno | Brasil | Remoto • PJ | Não divulgado | GCP, Kubernetes, Cloud Run, DevSecOps | Operar a infraestrutura em parceria com o time de segurança. Administração de PostgreSQL é diferencial. Anúncio VIP no Melhores Empregos. Confira as condições de acesso. | [Abrir vaga](https://www.melhoresempregos.com/vaga/devops-engineer/remoto/1457199/) |
+| Brivia — DevOps Sênior | Brasil | Remoto • PJ | Não divulgado | Azure DevOps, YAML, Terraform, Docker, Kubernetes | Redesenhar pipelines de entrega e automatizar a homologação de aplicações em Azure. Anúncio VIP no Melhores Empregos. Confira as condições de acesso. | [Abrir vaga](https://www.melhoresempregos.com/vaga/devops-senior/remoto/178594/) |
 
 ## 10 novas vagas • 23 de dezembro de 2026
 
