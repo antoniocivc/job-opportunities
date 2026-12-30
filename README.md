@@ -6,7 +6,7 @@
 
 Diretório comunitário de oportunidades para profissionais de tecnologia, com foco em SRE, DevOps, bancos de dados e desenvolvimento de software. O objetivo é ajudar pessoas da área a encontrar vagas em diferentes países e modalidades de trabalho.
 
-As listagens são revisadas e atualizadas com frequência. Cada categoria informa a data da revisão e traz links para os anúncios ou formulários. Em **29/12/2026**, retiramos 14 anúncios de uma fonte excluída da pesquisa. O catálogo reúne **101 vagas**, sendo 95 de SRE / DevOps, 2 de Database e 4 de Developer / Software Engineer.
+As listagens são revisadas e atualizadas com frequência. Cada categoria informa a data da revisão e traz links para os anúncios ou formulários. Em **29/12/2026**, na rodada mais recente, revisamos 95 vagas de SRE / DevOps, removemos 2 anúncios indisponíveis e incluímos 20 oportunidades, 10 delas com remuneração em libras. O catálogo reúne **119 vagas**, sendo 113 de SRE / DevOps, 2 de Database e 4 de Developer / Software Engineer.
 
 ## Categorias
 
